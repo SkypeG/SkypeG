@@ -26,5 +26,6 @@ A high school science student & builder passionate about **Full-Stack Web Develo
 ---
 📫 **Let's Connect:** 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rizky1515.off@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white)](https://your-website.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-username)
+[![Portfolio](https://img.shields.io/badge/Dev_Portfolio-000000?style=flat-square&logo=About.me&logoColor=white)](https://your-website.com)
+[![Photography Portfolio](https://img.shields.io/badge/Photography_Portfolio-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white)](https://adobe.ly/4tx9m7h)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/your-discord-id)
