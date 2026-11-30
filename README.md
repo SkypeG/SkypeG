@@ -1,4 +1,4 @@
-### Hi there, I'm [Your Name] 👋
+### Hi there, I'm M. Rizky Akbar 👋
 
 A high school science student & builder passionate about **Full-Stack Web Development**, **IoT & Embedded Systems**, and **Self-Hosted Infrastructure**. When I’m not writing code or tinkering with servers, you’ll find me leading student council initiatives, playing guitar, or flying virtual Airbus jets.
 
